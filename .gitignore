@@ -1,0 +1,30 @@
+
+# Model weights and checkpoints
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Model directories
+final_model/
+checkpoints/
+
+# Dataset files
+data/*.csv
+train.csv
+test.csv
+
+# Full prediction dumps
+predictions/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment files and secrets
+.env
+*.key
