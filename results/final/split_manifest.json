@@ -1,0 +1,6 @@
+{
+  "val_index_sha1": "ecdcfc53158567619d0339a338c71a3db6c7849f",
+  "n_train": 6928,
+  "n_val": 770,
+  "split_seed": 42
+}
